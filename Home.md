@@ -1,1 +1,1 @@
-Welcome to the vrix.github.io wiki!
+有时候，需要记录一下自己收集的资料。这个地方很合适。
